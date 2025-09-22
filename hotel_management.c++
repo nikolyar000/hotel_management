@@ -12,7 +12,7 @@ class Booking
         this->id=id;
         this->from=from;
         this->to=to;
-        this->guest_bo=guest_no;
+        this->guest_no=guest_no;
     }
     void getBooking()
     {
@@ -28,13 +28,13 @@ class Room : public Booking
         string room_type;
     void setRoom(int id,string room_type)
     {
-        this-id=id;
+        this->id=id;
         this->room_type=room_type;
     }
     void getRoom()
     {
         cout<<"Room id="<<id<<endl;
-        cout<<"Toom type="<<room type<<endl;
+        cout<<"Toom type="<<room_type<<endl;
     }
 };
 class Guest : public Booking
@@ -80,7 +80,7 @@ int main()
     room.setRoom(201,"AC room");
     room.getBooking();
     room.getRoom();
-    geust.setBooking(1002,"27-July-2022","31-July-2022",4);
+    guest.setBooking(1002,"27-July-2022","31-July-2022",4);
     guest.setGuest("Nil","patil",23);
     guest.getBooking();
     guest.getGuest();
